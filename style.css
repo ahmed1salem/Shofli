@@ -1,0 +1,53 @@
+body {
+    background-color: #000000;
+    color: #FFFFFF;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+#startButton {
+    background-color: #FFFF00; /* High-contrast yellow */
+    color: #000000;
+    border: none;
+    padding: 20px 40px;
+    font-size: 2em;
+    cursor: pointer;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+#startButton:hover {
+    background-color: #dddd00;
+}
+
+#video {
+    width: 95%;
+    max-width: 960px;
+    height: auto;
+    border-radius: 10px;
+    transform: scaleX(-1); /* Mirror the video for a natural feel */
+}
+
+#status {
+    position: fixed;
+    bottom: 20px;
+    font-size: 1.2em;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 10px;
+    border-radius: 5px;
+}
